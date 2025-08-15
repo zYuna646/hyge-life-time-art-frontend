@@ -3,9 +3,26 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* App theme source variables */
+  --app-color-main: #0ea5e9;
+  --app-color-bg: var(--background);
+  --app-color-text: var(--foreground);
 }
 
 @theme inline {
+  /* Breakpoints */
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 1024px;
+  --breakpoint-lg: 1280px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 1960px;
+
+  /* Colors */
+  --color-main: var(--app-color-main);
+  --color-bg: var(--app-color-bg);
+  --color-text: var(--app-color-text);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -16,6 +33,9 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --app-color-main: #38bdf8;
+    --app-color-bg: var(--background);
+    --app-color-text: var(--foreground);
   }
 }
 
